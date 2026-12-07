@@ -1,10 +1,12 @@
 #	Minesweeper GUI
-#	
-#	Copyright (c) 2025 Royal_X (MIT License)
 #
-# 	https://github.com/RoyalXXX
-#  	https://royalxxx.itch.io
-#   https://sourceforge.net/u/royal-x
+#	MIT License
+#
+#	Copyright (c) 2025 Karen Kharatian
+#
+# 	https://github.com/karen-kharatian
+#  	https://k-soft.itch.io
+#   https://sourceforge.net/u/k-soft
 #
 #	Permission is hereby granted, free of charge, to any person obtaining a copy
 #	of this software and associated documentation files (the "Software"), to deal
