@@ -1,7 +1,7 @@
 # Minesweeper GUI: Inter-Process Communication in Godot
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Godot v4.6](https://img.shields.io/badge/Godot-v4.6-blue.svg)](https://godotengine.org/)
+[![Godot v4.8](https://img.shields.io/badge/Godot-v4.8-blue.svg)](https://godotengine.org/)
 
 Minesweeper GUI is a simple yet illustrative project demonstrating how to build a game using the Godot 4 engine while delegating all game logic and computations to an external C++ console application.
 
